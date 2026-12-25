@@ -1,0 +1,34 @@
+
+> disclosure-ledger-knolo@1.0.0 test
+> node --test audit.test.mjs
+
+✔ Complement exposes a protected cell (8.613227ms)
+✔ Same proposed aggregate without prior release (4.615603ms)
+✔ Combined reports still leave alternatives (1.308456ms)
+✔ Already determined before release (0.948666ms)
+✔ Conflicting totals (0.915828ms)
+✔ Incomplete history (0.069653ms)
+✔ Wrong population (0.140167ms)
+✔ Duplicate member (0.109542ms)
+✔ Finite bounds can determine a cell (1.319322ms)
+✔ Unbounded cost is refused (0.295956ms)
+✔ Two previous overlap reports (1.289638ms)
+✔ same proposal differs by history (10.525191ms)
+✔ report contains no feasible inferred values (4.473163ms)
+✔ rule receipt swaps and truncation fail (0.378688ms)
+✔ exhaustive independent closed-form oracle: all pair and complement sums 0..6 (1.259584ms)
+✔ constraint order and cell order do not change decision (3.576945ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 218.970883
+
+Independent-directory repeat (fresh npm ci; Node 24.24.0):
+16/16 unit tests passed again; four actual MCP receipts verified and cited,
+11 synthetic scenarios passed, 3 negative controls passed.
+Rebuilt evidence/pin.json compared byte-for-byte equal to original.
+This is a clean-directory repeat by the same assistant/environment, not independent human review.

@@ -1,0 +1,234 @@
+{
+  "pin": {
+    "sha256": "b47dddcc9b1071c3b550c695cd1a142f0e9cd791a1a6cd64aaaa02641540e7af",
+    "stateRoot": "sha256-8034471aa0fd2f5f2729c2934c6b05f80d79536c05083b2e4a3d6fb64c793806"
+  },
+  "exportFindings": 0,
+  "proofs": [
+    {
+      "query": "historyscope",
+      "objectId": "sha256-7bd1590224e21b1c124d426b09b52cf10c9f22817ef227336a23ad3bce8afd81",
+      "excerpt": "source: rules/01-history.md\nlocator: lines 1-3\n\n# Disclosure ledger: historyscope\nHistoryscope: assess a proposed exact aggregate against ALL prior exact public aggregates covering the same population and revision. Do not assess it in isolation. Require a declared complete history, disjoint atomic cells, a shared scope identifier, and explicit integer lower and upper bounds. Do not merge other scopes or silently omit constraints.",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_95608d8304734b5db080cd22",
+        "byteSha256": "b47dddcc9b1071c3b550c695cd1a142f0e9cd791a1a6cd64aaaa02641540e7af",
+        "stateRoot": "sha256-8034471aa0fd2f5f2729c2934c6b05f80d79536c05083b2e4a3d6fb64c793806",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-825b743f9afeb139ff851945dd6d68cf63e2758a07888b512ff1ec9a92bc94fd",
+        "pack": {
+          "byteSha256": "b47dddcc9b1071c3b550c695cd1a142f0e9cd791a1a6cd64aaaa02641540e7af",
+          "stateRoot": "sha256-8034471aa0fd2f5f2729c2934c6b05f80d79536c05083b2e4a3d6fb64c793806"
+        }
+      }
+    },
+    {
+      "query": "possibilityscan",
+      "objectId": "sha256-9f64ed863a1857f80f8f81f3773d143f0bcf5c4de51efcbb64f7160a8d5e7b83",
+      "excerpt": "source: rules/02-possibility.md\nlocator: lines 1-3\n\n# Disclosure ledger: possibilityscan\nPossibilityscan: enumerate every feasible bounded integer assignment satisfying the supplied exact sum constraints. For each protected cell count its distinct feasible values before and after the proposed release. A cell is uniquely determined when its distinct-value count is one. Nonunique values are not a general privacy guarantee.",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_e465990430d6420097dee9a3",
+        "byteSha256": "b47dddcc9b1071c3b550c695cd1a142f0e9cd791a1a6cd64aaaa02641540e7af",
+        "stateRoot": "sha256-8034471aa0fd2f5f2729c2934c6b05f80d79536c05083b2e4a3d6fb64c793806",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-89416dc1429faf2ae67829e1fc4fceed544f9a1028b90a401700707c33572dc5",
+        "pack": {
+          "byteSha256": "b47dddcc9b1071c3b550c695cd1a142f0e9cd791a1a6cd64aaaa02641540e7af",
+          "stateRoot": "sha256-8034471aa0fd2f5f2729c2934c6b05f80d79536c05083b2e4a3d6fb64c793806"
+        }
+      }
+    },
+    {
+      "query": "holdgate",
+      "objectId": "sha256-635303ff3439cbf67fe47babbb186ea6defddfa9ed600f6ea4697953e06a8fba",
+      "excerpt": "source: rules/03-hold.md\nlocator: lines 1-3\n\n# Disclosure ledger: holdgate\nHoldgate: hold a release when any protected cell becomes uniquely determined, or was already uniquely determined before the proposal. Hold on inconsistent constraints, incomplete history, mismatched scope, invalid inputs, or search bounds exceeded. Otherwise report only no exact-cell determination detected under the supplied model; never claim anonymous or safe.",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_4527b69758814a578751e9f3",
+        "byteSha256": "b47dddcc9b1071c3b550c695cd1a142f0e9cd791a1a6cd64aaaa02641540e7af",
+        "stateRoot": "sha256-8034471aa0fd2f5f2729c2934c6b05f80d79536c05083b2e4a3d6fb64c793806",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-26defe6c54d5984b215dfe3541c4ec5a8f164fece92206939c052f7f26d574b3",
+        "pack": {
+          "byteSha256": "b47dddcc9b1071c3b550c695cd1a142f0e9cd791a1a6cd64aaaa02641540e7af",
+          "stateRoot": "sha256-8034471aa0fd2f5f2729c2934c6b05f80d79536c05083b2e4a3d6fb64c793806"
+        }
+      }
+    },
+    {
+      "query": "evidenceboundary",
+      "objectId": "sha256-049af9453a8e2e2bdd5dc3861b03f7622a791fbaafde002d2002f57adca3522b",
+      "excerpt": "source: rules/04-evidence.md\nlocator: lines 1-3\n\n# Disclosure ledger: evidenceboundary\nEvidenceboundary: bind the applied rule to the exact retrieved source, image pin and portable receipt. A successful receipt verifies retrieval integrity, not completeness of the release ledger or truth of the inputs. Report only candidate counts, never inferred values. Keep all records local; the example uses fictional counts exclusively.",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_318469ab3a5d49d9a958dce5",
+        "byteSha256": "b47dddcc9b1071c3b550c695cd1a142f0e9cd791a1a6cd64aaaa02641540e7af",
+        "stateRoot": "sha256-8034471aa0fd2f5f2729c2934c6b05f80d79536c05083b2e4a3d6fb64c793806",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-42d988b01ed42ca15e8d716a77fa71d2121480ee52ba7fff10040e3e4d45f233",
+        "pack": {
+          "byteSha256": "b47dddcc9b1071c3b550c695cd1a142f0e9cd791a1a6cd64aaaa02641540e7af",
+          "stateRoot": "sha256-8034471aa0fd2f5f2729c2934c6b05f80d79536c05083b2e4a3d6fb64c793806"
+        }
+      }
+    }
+  ],
+  "negativeControls": {
+    "tamperedReceiptRejected": true,
+    "tamperedCitationRejected": true,
+    "swappedRuleRejected": true
+  },
+  "results": [
+    {
+      "name": "Complement exposes a protected cell",
+      "decision": "HOLD",
+      "reason": "NEW_EXACT_DETERMINATION",
+      "beforeWorlds": 730,
+      "afterWorlds": 90,
+      "counts": [
+        {
+          "id": "A",
+          "before": 10,
+          "after": 1
+        }
+      ]
+    },
+    {
+      "name": "Same proposed aggregate without prior release",
+      "decision": "NO_EXACT_DETERMINATION_DETECTED",
+      "reason": "BOUNDED_MODEL_ONLY",
+      "beforeWorlds": 10000,
+      "afterWorlds": 900,
+      "counts": [
+        {
+          "id": "A",
+          "before": 10,
+          "after": 10
+        }
+      ]
+    },
+    {
+      "name": "Combined reports still leave alternatives",
+      "decision": "NO_EXACT_DETERMINATION_DETECTED",
+      "reason": "BOUNDED_MODEL_ONLY",
+      "beforeWorlds": 730,
+      "afterWorlds": 90,
+      "counts": [
+        {
+          "id": "A",
+          "before": 10,
+          "after": 9
+        }
+      ]
+    },
+    {
+      "name": "Already determined before release",
+      "decision": "HOLD",
+      "reason": "ALREADY_DETERMINED",
+      "beforeWorlds": 1000,
+      "afterWorlds": 90,
+      "counts": [
+        {
+          "id": "A",
+          "before": 1,
+          "after": 1
+        }
+      ]
+    },
+    {
+      "name": "Conflicting totals",
+      "decision": "HOLD",
+      "reason": "INCONSISTENT_CONSTRAINTS",
+      "beforeWorlds": 900,
+      "afterWorlds": 0,
+      "counts": [
+        {
+          "id": "A",
+          "before": 10,
+          "after": 0
+        }
+      ]
+    },
+    {
+      "name": "Incomplete history",
+      "decision": "HOLD",
+      "reason": "INCOMPLETE_HISTORY_OR_SCOPE"
+    },
+    {
+      "name": "Wrong population",
+      "decision": "HOLD",
+      "reason": "SCOPE_MISMATCH"
+    },
+    {
+      "name": "Duplicate member",
+      "decision": "HOLD",
+      "reason": "INVALID_CONSTRAINT"
+    },
+    {
+      "name": "Finite bounds can determine a cell",
+      "decision": "HOLD",
+      "reason": "NEW_EXACT_DETERMINATION",
+      "beforeWorlds": 10000,
+      "afterWorlds": 100,
+      "counts": [
+        {
+          "id": "A",
+          "before": 10,
+          "after": 1
+        }
+      ]
+    },
+    {
+      "name": "Unbounded cost is refused",
+      "decision": "HOLD",
+      "reason": "SEARCH_BOUND_EXCEEDED"
+    },
+    {
+      "name": "Two previous overlap reports",
+      "decision": "HOLD",
+      "reason": "NEW_EXACT_DETERMINATION",
+      "beforeWorlds": 80,
+      "afterWorlds": 10,
+      "counts": [
+        {
+          "id": "A",
+          "before": 8,
+          "after": 1
+        }
+      ]
+    }
+  ]
+}

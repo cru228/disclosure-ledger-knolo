@@ -1,0 +1,19 @@
+{
+  "name": "disclosure-ledger-knolo",
+  "version": "1.0.0",
+  "description": "Synthetic bounded aggregate release audit with pinned Knolo evidence",
+  "scripts": {
+    "test": "node --test audit.test.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "Apache-2.0",
+  "type": "module",
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/mcp": "0.2.4"
+  },
+  "private": true
+}
